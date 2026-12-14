@@ -134,3 +134,4 @@ Pour l'instant, seules les stations longues ont assez de saisons pour des tercil
 
 Données : [data.gov.ma](https://data.gov.ma), licence ODbL (réutilisation libre avec citation de la source).
 Compléments : NASA POWER (météo) et Copernicus Sentinel-2 (végétation), interrogés uniquement sur des zones du Maroc.
+Réalisé par : Alae Lahbichi et Taha Akajjaj
